@@ -41,23 +41,19 @@ export function HeroCarousel() {
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.9, ease: 'easeOut' }}
-            className={`absolute ${
-              slide.imageClassName || 'inset-0 h-full w-full object-cover object-center'
+            className={`absolute brightness-[1.2] contrast-[1.06] saturate-[1.08] ${
+              slide.imageClassName || 'inset-0 h-full w-full object-cover object-[70%_center] sm:object-center'
             }`}
           />
         </AnimatePresence>
         <div
-          className={`absolute inset-0 bg-gradient-to-r ${
-            slide.id === 2
-              ? 'from-ink via-ink/90 sm:via-ink/70 to-transparent'
-              : 'from-ink via-ink/80 to-ink/20'
-          }`}
+          className="absolute inset-0 bg-gradient-to-r from-ink/85 via-ink/45 to-transparent sm:from-ink/75 sm:from-0% sm:via-ink/25 sm:via-38% sm:to-transparent sm:to-62%"
           aria-hidden="true"
         />
-        
-        {slide.id !== 2 && (
-          <div className="absolute inset-0 bg-ink/30" aria-hidden="true" />
-        )}
+        <div
+          className="absolute inset-0 bg-gradient-to-t from-ink/40 from-0% via-transparent via-22% to-transparent"
+          aria-hidden="true"
+        />
 
         <div className="relative mx-auto flex h-full w-full max-w-[1320px] items-center px-4 pt-4 pb-20 sm:px-6 sm:pt-6 sm:pb-24 lg:px-8">
           <AnimatePresence mode="wait">

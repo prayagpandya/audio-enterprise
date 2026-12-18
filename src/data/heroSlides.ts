@@ -16,37 +16,35 @@ export const heroSlides: HeroSlide[] = [
     eyebrow: 'Professional Sound Systems',
     title: 'Professional Sound.\nPowerful Performance.',
     subtitle:
-      'Explore professional audio equipment for events, DJs, studios, live performances and commercial installations.',
+      'Explore authentic SS Audio mixers and SS Audio & SHUPU stage microphones — engineered for live events, studios, and commercial installations.',
     image: IMG.heroStage,
     href: '/products'
   },
   {
     id: 2,
-    eyebrow: 'Professional Mixers & Amplifiers',
+    eyebrow: 'SS Audio NZ Series Mixers',
     title: 'Control Every\nDetail Of Your Sound.',
     subtitle:
-      'Analog and digital consoles, touring amplifiers and processors — specified, supplied and supported by our engineers.',
+      '12-channel and 18-channel Dual 24-bit 199 DSP mixing consoles with Big Display, 7-band EQ, Bluetooth, and Dual Type-C OTG streaming.',
     image: IMG.heroMixer,
-    href: '/category/mixers',
-    imageClassName:
-      'object-contain object-bottom sm:object-right-bottom lg:object-right max-h-[72%] sm:max-h-[82%] lg:max-h-[88%] w-auto max-w-[90%] sm:max-w-[50%] lg:max-w-[48%] right-4 sm:right-10 lg:right-20 bottom-14 sm:bottom-12 lg:bottom-auto lg:top-1/2 lg:-translate-y-1/2 inset-auto'
+    href: '/category/mixers'
   },
   {
     id: 3,
-    eyebrow: 'Stage Lighting & SFX',
-    title: 'Create Unforgettable\nExperiences.',
+    eyebrow: 'SS Audio Wired Microphones',
+    title: 'Crystal Clear Vocals.\nBuilt For The Stage.',
     subtitle:
-      'Moving heads, LED PARs, lasers and atmospheric effects to transform any stage, banquet hall or club.',
-    image: IMG.heroLighting,
-    href: '/category/lighting-sfx'
+      'Cardioid unidirectional dynamic microphones — SS 706, SS 600, and SS 313 — engineered for high sensitivity, punch, and road durability.',
+    image: IMG.heroMicsSS,
+    href: '/category/microphones'
   },
   {
     id: 4,
-    eyebrow: 'Complete Audio Solutions',
-    title: 'Everything You Need\nIn One Place.',
+    eyebrow: 'SHUPU Stage Microphones',
+    title: 'Tour-Tested Clarity.\nEvery Single Performance.',
     subtitle:
-      'From drivers and cabinets to cables, connectors and spare parts — a full professional catalogue with expert guidance.',
-    image: IMG.heroComplete,
-    href: '/products'
+      'Precision SHUPU SM 9.4S, SM-59ND, SM-8000, and SM-999 cardioid dynamic microphones crafted for live vocals, speech, and instruments.',
+    image: IMG.heroMicsShupu,
+    href: '/category/microphones'
   }
 ];

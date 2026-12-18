@@ -5,10 +5,10 @@
 
 export const IMG = {
   // Hero slides
-  heroStage: '/amplifiersImg.webp',
-  heroMixer: '/mixersImg.webp',
-  heroLighting: '/lightingImg.webp',
-  heroComplete: '/activeSpeakersImg.webp',
+  heroStage: '/hero-stage.jpg',
+  heroMixer: '/hero-mixer.jpg',
+  heroMicsSS: '/hero-mics-ss.jpg',
+  heroMicsShupu: '/hero-mics-shupu.jpg',
 
   // Amplifiers
   amplifier: '/amplifiersImg.webp',
